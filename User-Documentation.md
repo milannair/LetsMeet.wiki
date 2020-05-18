@@ -1,6 +1,11 @@
 # Description
 LetsMeet is a useful tool for teams and groups to see when colleagues, family, or friends are available, and schedule a meeting time that works for everyone. A user indicates their weekly availability, joins or creates a group, and 
 
+# How to install
+
+# How to run
+
+# How to report a bug
 
 A high-level description. What does the system do and why would a user want to use it.
 
