@@ -2,7 +2,6 @@
 LetsMeet is a useful tool for teams and groups to see when colleagues, family, or friends are available, and schedule a meeting time that works for everyone. A user indicates their weekly availability, joins or creates a group, and 
 
 # How to install
-Once you have the source code, open up a terminal, and cd to project location. Make sure you are in the root directory of the project and run the ```init.sh``` script with ‘bash init.sh’ or on your terminal if on mac or unix or from a GitBash terminal if you’re on Windows. Wait until the script adds all the required dependencies to the project. Once done, you should cd into the frontend directory with ‘cd frontend’  and run ‘npm start’ to compile the frontend. A tab should popup on your browser, if it does not, then just navigate to http://localhost:19002/ on your browser. 
 
 # How to run
 
