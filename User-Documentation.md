@@ -7,15 +7,23 @@ LetsMeet is a scheduling app focused on mobile users that allows users to create
 2. Make sure you are in the root directory of the project and run the `init.sh` script with `bash init.sh` or on your terminal if on mac or unix or from a GitBash terminal if you’re on Windows. Wait until the script adds all the required dependencies to the project. 
 
 3. After it is done installing it will display a message that tells you to install expo-cli. Use the command `yarn global add expo-cli` in an administrator terminal if on Windows or `sudo npm install -g expo-cli` if you are on macOS or a Unix distribution. Use command `expo-cli` on a terminal to make sure `expo-cli` is installed; you should get an output like this:
+![](https://github.com/milannair/LetsMeet/blob/master/images/install1.PNG)
 
 If you don’t get this then try the instructions to install expo-cli from https://www.npmjs.com/package/expo-cli
 
 # How to run
-1. To run the backend, go to the /api directory with `cd api` and run `npm start`. If successful, you should get a message in the console like `Running LetsMeet API @ localhost:8000`. 
+1. To run the backend, go to the /api directory with `cd api` and run `npm start`. If successful, you should get a message in the console like `Running LetsMeet API @ localhost:8000`.  
+![](https://github.com/milannair/LetsMeet/blob/master/images/run1.PNG)
 
-2. To run the frontend, cd into the /frontend directory with `cd frontend`  and run `npm start` to compile the frontend. A tab should popup on your browser, if it does not, then just navigate to http://localhost:19002/ on your browser. The left panel in the browser should look like this: 
+2. To run the frontend, cd into the /frontend directory with `cd frontend`  and run `npm start` to compile the frontend. A tab should popup on your browser, if it does not, then just navigate to http://localhost:19002/ on your browser. The left panel in the browser should look like this:  
+![](https://github.com/milannair/LetsMeet/blob/master/images/run2.PNG)
 
 From here, you can either run the application on Android (emulator), iOS (emulator), or web by clicking on “Run on Android device/emulator”, “Run on iOS simulator”, or “Run in web browser”, respectively. To run on your mobile device, install the Expo app on your device then scan the QR code.
+
+##(NOTE: Make sure to read the directions given by the script carefully. It details how to install expo-cli globally; a requirement to run the frontend. In particular, it will probably ask you to `sudo npm install -g expo-cli`)  
+![](https://github.com/milannair/LetsMeet/blob/master/images/run3.PNG)
+
+(Running the script a second time will ONLY produce a connection string that can be used in mongoDB compass for DB access)##
 
 # How to use
 You can assume that your user is familiar with your particular platform (e.g., use of a Web browser, desktop applications, or mobile applications). For missing functionality, your documentation should simply indicate that this functionality is work in progress.
