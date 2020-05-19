@@ -2,19 +2,35 @@
 LetsMeet is a scheduling app focused on mobile users that allows users to create a default schedule and schedule meetings through making LetsMeet groups. It makes scheduling events quicker and easier by avoiding the long conversations people need to have about each of their personal calendars in order to schedule events together. Other alternatives like When2Meet, Google Calendar and Doodle either have an unintuitive UI or require multiple steps to find an ideal meeting time for a group. Our app asks each user to have a default schedule with their availability and as soon as multiple people join a group, the app suggests the times that work for all people in the group. Members can request a meeting time with knowledge of group availability beforehand and vote on it to decide the ideal time for the group.
 
 # How to install
-Once you have the source code, open up a terminal, and cd to project location. Make sure you are in the root directory of the project and run the `init.sh` script with `bash init.sh` or on your terminal if on mac or unix or from a GitBash terminal if you’re on Windows. Wait until the script adds all the required dependencies to the project. After it is done installing it will display a message that tells you to install expo-cli. Use the command `yarn global add expo-cli` in an administrator terminal if on Windows or `sudo npm install -g expo-cli` if you are on macOS or a Unix distribution. Use command `expo-cli` on a terminal to make sure `expo-cli` is installed; you should get an output like this:
+1. Once you have the source code, open up a terminal, and cd to project location. 
+
+2. Make sure you are in the root directory of the project and run the `init.sh` script with `bash init.sh` or on your terminal if on mac or unix or from a GitBash terminal if you’re on Windows. Wait until the script adds all the required dependencies to the project. 
+
+3. After it is done installing it will display a message that tells you to install expo-cli. Use the command `yarn global add expo-cli` in an administrator terminal if on Windows or `sudo npm install -g expo-cli` if you are on macOS or a Unix distribution. Use command `expo-cli` on a terminal to make sure `expo-cli` is installed; you should get an output like this:
+
 If you don’t get this then try the instructions to install expo-cli from https://www.npmjs.com/package/expo-cli
 
 # How to run
+1. To run the backend, go to the /api directory with `cd api` and run `npm start`. If successful, you should get a message in the console like `Running LetsMeet API @ localhost:8000`. 
+
+2. To run the frontend, cd into the /frontend directory with `cd frontend`  and run `npm start` to compile the frontend. A tab should popup on your browser, if it does not, then just navigate to http://localhost:19002/ on your browser. The left panel in the browser should look like this: 
+
+From here, you can either run the application on Android (emulator), iOS (emulator), or web by clicking on “Run on Android device/emulator”, “Run on iOS simulator”, or “Run in web browser”, respectively. To run on your mobile device, install the Expo app on your device then scan the QR code.
+
+# How to use
+You can assume that your user is familiar with your particular platform (e.g., use of a Web browser, desktop applications, or mobile applications). For missing functionality, your documentation should simply indicate that this functionality is work in progress.
+A: When you open the app, you will first be asked to Login. If you have not yet created an account, you can click on the “Sign Up” button, fill out the required fields, and click on “Finish” to create your account. After logging in or signing up, you will be taken to the main screen.
+There are 4 main tabs on the main screen: 
+* Meetings (Work in progress)
+    * When you first log in or sign up, you will be taken to the Meetings tab where you can view your upcoming confirmed and tentative meetings.
+* Groups (Work in progress)
+    * The Groups tab shows you all of the groups you’re in. You can click on a group to see the group schedule, request meeting times, and vote on meeting times. You can also press on the “+” FAB to create a group and choose members to invite by username. 
+* Notifications (Work in progress)
+    * The Notifications tab shows you all of the group requests you’ve received. You can either “Accept” or “Decline” each group request. 
+* Profile (Work in progress)
+    * The Profile tab shows your basic information (display name, username, email) as well as your schedule. You can edit your profile (display name, username, email, password), delete your account, and edit your schedule using the FAB.
+
 
 # How to report a bug
 
-A high-level description. What does the system do and why would a user want to use it.
-
-How to install the software. If your system has prerequisites (e.g., tools, libraries, emulators, third-party applications, etc.), your instructions should list all of them and indicate how to install and configure them.
-
-How to run the software. How to start up the system?
-
-How to use the software. You can assume that your user is familiar with your particular platform (e.g., use of a Web browser, desktop applications, or mobile applications). For missing functionality, your documentation should simply indicate that this functionality is work in progress.
-
-How to report a bug. This should include not just the mechanics (a pointer to your issue tracker), but also what information is needed. You can set up a bug-report template in your issue tracker, or you can reference a resource about how to write a good bug report. Here is an example for bug reporting guidelines.
+If you’ve found a bug, please submit an Issue to the Issues tab of our [Github repo](https://github.com/milannair/LetsMeet/issues). Please follow the template shown in the web editor, we would really appreciate it
