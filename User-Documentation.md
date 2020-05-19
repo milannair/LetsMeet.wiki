@@ -20,10 +20,10 @@ If you don’t get this then try the instructions to install expo-cli from https
 
 From here, you can either run the application on Android (emulator), iOS (emulator), or web by clicking on “Run on Android device/emulator”, “Run on iOS simulator”, or “Run in web browser”, respectively. To run on your mobile device, install the Expo app on your device then scan the QR code.
 
-##(NOTE: Make sure to read the directions given by the script carefully. It details how to install expo-cli globally; a requirement to run the frontend. In particular, it will probably ask you to `sudo npm install -g expo-cli`)  
+##(NOTE: Make sure to read the directions given by the script carefully. It details how to install expo-cli globally; a requirement to run the frontend. In particular, it will probably ask you to `sudo npm install -g expo-cli`)##  
 ![](https://github.com/milannair/LetsMeet/blob/master/images/run3.PNG)
 
-(Running the script a second time will ONLY produce a connection string that can be used in mongoDB compass for DB access)##
+##(Running the script a second time will ONLY produce a connection string that can be used in mongoDB compass for DB access)##
 
 # How to use
 You can assume that your user is familiar with your particular platform (e.g., use of a Web browser, desktop applications, or mobile applications). For missing functionality, your documentation should simply indicate that this functionality is work in progress.
