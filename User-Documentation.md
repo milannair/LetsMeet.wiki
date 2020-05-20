@@ -2,14 +2,18 @@
 LetsMeet is a scheduling app focused on mobile users that allows users to create a default schedule and schedule meetings through making LetsMeet groups. It makes scheduling events quicker and easier by avoiding the long conversations people need to have about each of their personal calendars in order to schedule events together. Other alternatives like When2Meet, Google Calendar and Doodle either have an unintuitive UI or require multiple steps to find an ideal meeting time for a group. Our app asks each user to have a default schedule with their availability and as soon as multiple people join a group, the app suggests the times that work for all people in the group. Members can request a meeting time with knowledge of group availability beforehand and vote on it to decide the ideal time for the group.
 
 ## How to install
-1. Once you have the source code from cloning the master branch, open up a terminal, and cd to project location. 
+1. Install Node.js on your computer. We recommend the latest LTS or current release. You may download Node.js from the [official website](https://nodejs.org/).
 
-2. Make sure you are in the root directory of the project and run the `init.sh` script with `bash init.sh` or on your terminal if on mac or unix or from a GitBash terminal if you’re on Windows. Wait until the script adds all the required dependencies to the project. 
+2. Once you have the source code from cloning the master branch, open up a terminal, and `cd` to project location. 
 
-3. After it is done installing it will display a message that tells you to install expo-cli. Use the command `yarn global add expo-cli` in an administrator terminal if on Windows or `sudo npm install -g expo-cli` if you are on macOS or a Unix distribution. Use command `expo-cli` on a terminal to make sure `expo-cli` is installed; you should get an output like this:  
+3. Make sure you are in the root directory of the project and run the `init.sh` script with `bash init.sh` or on your terminal if on Mac or Unix or from a Git Bash terminal if you’re on Windows. Wait until the script adds all the required dependencies to the project. 
+
+4. After it is done installing it will display a message that tells you to install expo-cli. Use the command `yarn global add expo-cli` in an administrator terminal if on Windows or `sudo npm install -g expo-cli` if you are on macOS or a Unix distribution. Use command `expo-cli` on a terminal to make sure `expo-cli` is installed; you should get an output like this:  
 ![](https://github.com/milannair/LetsMeet/blob/master/images/install1.PNG)
 
 If you don’t get this then try the instructions to install expo-cli from https://www.npmjs.com/package/expo-cli
+
+5. To successfully run the backend, you should also install nodemon using the same method, by running `yarn global add nodemon` or `sudo npm install -g nodemon`.
 
 ## How to run
 1. To run the backend, go to the /api directory with `cd api` and run `npm start`. If successful, you should get a message in the console like `Running LetsMeet API @ localhost:8000`.  
