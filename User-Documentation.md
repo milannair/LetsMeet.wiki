@@ -1,7 +1,7 @@
-# Description
+## Description
 LetsMeet is a scheduling app focused on mobile users that allows users to create a default schedule and schedule meetings through making LetsMeet groups. It makes scheduling events quicker and easier by avoiding the long conversations people need to have about each of their personal calendars in order to schedule events together. Other alternatives like When2Meet, Google Calendar and Doodle either have an unintuitive UI or require multiple steps to find an ideal meeting time for a group. Our app asks each user to have a default schedule with their availability and as soon as multiple people join a group, the app suggests the times that work for all people in the group. Members can request a meeting time with knowledge of group availability beforehand and vote on it to decide the ideal time for the group.
 
-# How to install
+## How to install
 1. Once you have the source code, open up a terminal, and cd to project location. 
 
 2. Make sure you are in the root directory of the project and run the `init.sh` script with `bash init.sh` or on your terminal if on mac or unix or from a GitBash terminal if you’re on Windows. Wait until the script adds all the required dependencies to the project. 
@@ -25,7 +25,7 @@ From here, you can either run the application on Android (emulator), iOS (emulat
 
 **(Running the script a second time will ONLY produce a connection string that can be used in mongoDB compass for DB access)**
 
-# How to use
+## How to use
 You can assume that your user is familiar with your particular platform (e.g., use of a Web browser, desktop applications, or mobile applications). For missing functionality, your documentation should simply indicate that this functionality is work in progress.
 A: When you open the app, you will first be asked to Login. If you have not yet created an account, you can click on the “Sign Up” button, fill out the required fields, and click on “Finish” to create your account. After logging in or signing up, you will be taken to the main screen.
 There are 4 main tabs on the main screen: 
@@ -39,6 +39,6 @@ There are 4 main tabs on the main screen:
     * The Profile tab shows your basic information (display name, username, email) as well as your schedule. You can edit your profile (display name, username, email, password), delete your account, and edit your schedule using the FAB.
 
 
-# How to report a bug
+## How to report a bug
 
 If you’ve found a bug, please submit an Issue to the Issues tab of our [Github repo](https://github.com/milannair/LetsMeet/issues). Please follow the template shown in the web editor, we would really appreciate it
