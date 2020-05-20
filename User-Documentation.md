@@ -13,7 +13,7 @@ If you don’t get this then try the instructions to install expo-cli from https
 
 ## How to run
 1. To run the backend, go to the /api directory with `cd api` and run `npm start`. If successful, you should get a message in the console like `Running LetsMeet API @ localhost:8000`.  
-![](https://github.com/milannair/LetsMeet/blob/master/images/run1.PNG)
+![hello](https://github.com/milannair/LetsMeet/blob/master/images/run1.PNG)
 
 2. To run the frontend, cd into the /frontend directory with `cd frontend`  and run `npm start` to compile the frontend. A tab should popup on your browser, if it does not, then just navigate to http://localhost:19002/ on your browser. The left panel in the browser should look like this:  
 ![](https://github.com/milannair/LetsMeet/blob/master/images/run2.PNG)
