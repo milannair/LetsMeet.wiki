@@ -11,7 +11,7 @@ LetsMeet is a scheduling app focused on mobile users that allows users to create
 
 If you don’t get this then try the instructions to install expo-cli from https://www.npmjs.com/package/expo-cli
 
-# How to run
+## How to run
 1. To run the backend, go to the /api directory with `cd api` and run `npm start`. If successful, you should get a message in the console like `Running LetsMeet API @ localhost:8000`.  
 ![](https://github.com/milannair/LetsMeet/blob/master/images/run1.PNG)
 
