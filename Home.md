@@ -1,2 +1,3 @@
 Welcome to the LetsMeet wiki!  
-Use the sidebar to navigate between developer documentation and user documentation.
+Click [here](https://github.com/milannair/LetsMeet/wiki/User-Documentation) for developer documentation <br/>
+Click [here](https://github.com/milannair/LetsMeet/wiki/Developer-Documentation) for user documentation
