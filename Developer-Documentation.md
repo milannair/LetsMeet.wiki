@@ -22,7 +22,7 @@ Clone the github repo at https://github.com/milannair/LetsMeet
 
 ## How to build the software
 Our project uses JavaScript and Node.js, so it can run directly without any compilation. However, you need to install dependency packages with `npm` before running it.
-To set up dependencies, you may follow the installation instruction in our [User Documentation](https://github.com/milannair/LetsMeet/wiki/User-Documentation). 
+To set up dependencies, you may follow the installation instruction in our [User Documentation](https://github.com/milannair/LetsMeet/wiki/User-Documentation#how-to-install). 
 After that, to run backend and frontend, change your working directory to `/api` and `/frontend` respectively, and run `npm start`.
 
 ## How to test the software
