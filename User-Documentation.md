@@ -7,7 +7,7 @@ LetsMeet is a scheduling app focused on mobile users that allows users to create
 2. Make sure you are in the root directory of the project and run the `init.sh` script with `bash init.sh` or on your terminal if on mac or unix or from a GitBash terminal if you’re on Windows. Wait until the script adds all the required dependencies to the project. 
 
 3. After it is done installing it will display a message that tells you to install expo-cli. Use the command `yarn global add expo-cli` in an administrator terminal if on Windows or `sudo npm install -g expo-cli` if you are on macOS or a Unix distribution. Use command `expo-cli` on a terminal to make sure `expo-cli` is installed; you should get an output like this:
-![](https://github.com/milannair/LetsMeet/blob/master/images/install1.PNG)
+![](https://github.com/milannair/LetsMeet/blob/master/images/install1.png)
 
 If you don’t get this then try the instructions to install expo-cli from https://www.npmjs.com/package/expo-cli
 
