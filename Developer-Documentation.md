@@ -3,16 +3,16 @@ Clone the github repo at https://github.com/milannair/LetsMeet
 
 ## Directory Structure
 * `api`: code for the back-end server
-    * ‘server/controllers’: controllers that send and receive data to and from the database.
-    * ‘server/models’: the data models that correspond to the documents on the database in MongoDB
+    * `server/controllers`: controllers that send and receive data to and from the database.
+    * `server/models`: the data models that correspond to the documents on the database in MongoDB
     * `__tests__`: unit tests
 * `frontend`: code for the front-end app
-    * ‘components’: React Native UI components to use in screens
-    * ‘controllers’: controllers that send and receive data to and from the backend API
-    * ‘models’: data models that correspond to documents in the MongoDB database
-    * ‘navigation’: navigation system for our application
-    * ‘screens’: React Native UI screens to house any number of components
-    * ‘App.js’: React Native entry point (parent component)
+    * `components`: React Native UI components to use in screens
+    * `controllers`: controllers that send and receive data to and from the backend API
+    * `models`: data models that correspond to documents in the MongoDB database
+    * `navigation`: navigation system for our application
+    * `screens`: React Native UI screens to house any number of components
+    * `App.js`: React Native entry point (parent component)
     * `__tests__`: unit tests
 * `scripts`: useful scripts for the building and developing process
 * `init.sh`: the init script that creates the `api/.env` file, which stores database credentials
@@ -22,7 +22,7 @@ Clone the github repo at https://github.com/milannair/LetsMeet
 
 ## How to build the software
 Our project uses JavaScript and Node.js, so it can run directly without any compilation. However, you need to install dependency packages with `npm` before running it.
-To set up dependencies, you may follow the installation instruction in our [User Documentation](link-to-usr-doc). 
+To set up dependencies, you may follow the installation instruction in our [User Documentation](https://github.com/milannair/LetsMeet/wiki/User-Documentation). 
 After that, to run backend and frontend, change your working directory to `/api` and `/frontend` respectively, and run `npm start`.
 
 ## How to test the software
