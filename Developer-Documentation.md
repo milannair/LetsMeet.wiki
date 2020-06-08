@@ -74,7 +74,7 @@ tutorials](https://docs.mongodb.com/manual/installation/#mongodb-community-editi
 ## Testing the Software
 
 To run automated tests for the backend and frontend, go to the `api` and
-`frontend` directories respectively and running `npm test`.
+`frontend` directories respectively and run `npm test`.
 
 ## Adding New Tests
 
